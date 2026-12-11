@@ -3,6 +3,7 @@ import { chromium, firefox, webkit } from "playwright";
 import { getDeviceConfig} from "../devices/mobileDevices";
 import { environment } from "../config/environment";
 import { TextBoxPage } from "../pages/TextBoxPage";
+import { WebTablesPage } from "../pages/WebTablesPage";
 import { CustomWorld } from "../support/World";
 import { request } from "playwright/test";
 import { ApiClient } from "../api/ApiClient";
@@ -67,6 +68,9 @@ console.log(
  this.page.setDefaultTimeout(environment.defaultTimeout);
 
  this.textBoxPage=new TextBoxPage(this.page);
+
+ // Initialize the Web Tables Page Object
+ this.webTablePage=new WebTablesPage(this.page);
 
 }
 );

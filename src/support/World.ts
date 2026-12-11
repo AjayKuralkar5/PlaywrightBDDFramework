@@ -29,6 +29,10 @@ import type {
 import type{
     ApiClient
 } from "../api/ApiClient";
+
+import type { WebTableRecod } from "../pages/WebTablesPage";
+
+import { WebTablesPage } from "../pages/WebTablesPage";
 //we keep scenario-specific objects in CustomWorld
 //This will also make the framework better prepared for parallel execution later.
 export class CustomWorld extends World {
@@ -41,6 +45,8 @@ export class CustomWorld extends World {
     
     textBoxPage!: TextBoxPage;
     testData!: TextBoxData;
+    webTablePage!:WebTablesPage;
+    tableRecords: WebTableRecod[] =[];
 
     // API objects
     apiRequest!:APIRequestContext;

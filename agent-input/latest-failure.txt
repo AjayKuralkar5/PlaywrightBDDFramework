@@ -1,0 +1,20 @@
+Scenario:
+Submit valid Text Box details
+
+Failed Step:
+Then User should see submitted Text Box details
+
+Error:
+Expected substring: Pune, India
+
+Locator:
+#output permanentAddress
+
+Result:
+element not found
+
+Browser:
+Chromium
+
+Device:
+desktop

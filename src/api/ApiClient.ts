@@ -12,11 +12,7 @@ export class  ApiClient{
        this.request=request;
     }
 
-        private logRequest(
-        method: string,
-        endpoint: string,
-        body?: object
-    ): void {
+        private logRequest(method: string,endpoint: string,body?: object): void {
 
         console.log("\n======================================");
         console.log(`REQUEST METHOD : ${method}`);
@@ -24,32 +20,19 @@ export class  ApiClient{
 
         if (body) {
 
-            console.log(
-                "REQUEST BODY   :",
-                JSON.stringify(
-                    body,
-                    null,
-                    2
-                )
-            );
+            console.log( "REQUEST BODY   :",JSON.stringify(body, null, 2));
         }
 
         console.log("======================================");
     }
 
 
-    private async logResponse(
-        response: APIResponse
-    ): Promise<void> {
+    private async logResponse(response: APIResponse): Promise<void> {
 
         console.log("--------------------------------------");
-        console.log(
-            `RESPONSE STATUS : ${response.status()}`
-        );
+        console.log( `RESPONSE STATUS : ${response.status()}` );
 
-        console.log(
-            `RESPONSE URL    : ${response.url()}`
-        );
+        console.log( `RESPONSE URL    : ${response.url()}` );
 
         try {
 
